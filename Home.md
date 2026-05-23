@@ -1,0 +1,1 @@
+Essa wiki tem por objetivo documentar todo o código do robocup_demo, bem como suas alterações.
